@@ -1,81 +1,297 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Financial AI Project</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Financial AI Project</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f4f7fb;
+    color: #1e293b;
+}
+
+header {
+    background: #0b1745;
+    padding: 22px 8%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav h2 {
+    color: white;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+.hero {
+    background: linear-gradient(135deg, #0b1745, #164e91);
+    color: white;
+    text-align: center;
+    padding: 110px 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #38bdf8;
+    color: #082f49;
+    padding: 13px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+section h2 {
+    color: #0b1745;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+section p {
+    line-height: 1.8;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    width: 300px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #00000015;
+}
+
+.card h3 {
+    color: #164e91;
+    margin-bottom: 15px;
+}
+
+.tech-list {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.tech-list span {
+    background: #0b1745;
+    color: white;
+    padding: 14px 25px;
+    border-radius: 8px;
+}
+
+.project-links {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.project-links a {
+    background: #164e91;
+    color: white;
+    text-decoration: none;
+    padding: 15px 25px;
+    border-radius: 8px;
+}
+
+.project-links a:hover {
+    background: #0b1745;
+}
+
+footer {
+    background: #0b1745;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+    }
+
+    nav ul {
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+}
+</style>
 </head>
+
 <body>
 
 <header>
-    <nav>
-        <h2>Financial AI</h2>
-        <ul>
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#datasets">Datasets</a></li>
-            <li><a href="#technologies">Technologies</a></li>
-            <li><a href="#contact">Project</a></li>
-        </ul>
-    </nav>
+<nav>
+<h2>Financial AI</h2>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#datasets">Datasets</a></li>
+<li><a href="#technologies">Technologies</a></li>
+<li><a href="#project">Project Files</a></li>
+</ul>
+</nav>
 </header>
 
 <section id="home" class="hero">
-    <h1>Financial AI & Data Analytics</h1>
-    <p>Fraud Detection and Financial Risk Assessment</p>
-    <a href="#about" class="btn">Explore Project</a>
+<h1>Financial AI & Data Analytics</h1>
+
+<p>Fraud Detection and Financial Risk Assessment</p>
+
+<a href="#about" class="btn">Explore Project</a>
 </section>
 
 <section id="about">
-    <h2>About the Project</h2>
-    <p>
-        This project analyzes financial transactions and customer
-        financial information to identify fraudulent activities
-        and assess financial risk using data analytics.
-    </p>
+<h2>About The Project</h2>
+
+<p>
+This project focuses on analyzing financial transactions
+and customer financial information using Data Analytics.
+
+It contains two major modules:
+Fraud Detection and Financial Risk Assessment.
+
+The main objective is to identify suspicious financial
+transactions and understand customer financial risk
+through data cleaning, analysis and visualization.
+</p>
 </section>
 
 <section id="datasets">
-    <h2>Our Datasets</h2>
-    <div class="cards">
-        <div class="card">
-            <h3>Fraud Detection</h3>
-            <p>Analyzing financial transactions to identify suspicious
-            and fraudulent activities.</p>
-        </div>
+<h2>Project Modules</h2>
 
-        <div class="card">
-            <h3>Financial Risk Assessment</h3>
-            <p>Analyzing customer financial details and risk ratings
-            to understand financial risk.</p>
-        </div>
-    </div>
+<div class="cards">
+
+<div class="card">
+<h3>Fraud Detection</h3>
+<p>
+Analyzes 100,000 financial transactions to identify
+fraudulent activities, transaction types and suspicious
+transaction patterns.
+</p>
+</div>
+
+<div class="card">
+<h3>Financial Risk Assessment</h3>
+<p>
+Analyzes 15,000 customer records to understand
+Low, Medium and High financial risk categories.
+</p>
+</div>
+
+</div>
 </section>
 
 <section id="technologies">
-    <h2>Technologies Used</h2>
-    <div class="tech-list">
-        <span>Python</span>
-        <span>SQL</span>
-        <span>Excel</span>
-        <span>Power BI</span>
-        <span>HTML</span>
-        <span>CSS</span>
-        <span>JavaScript</span>
-    </div>
+<h2>Technologies Used</h2>
+
+<div class="tech-list">
+<span>Python</span>
+<span>SQL</span>
+<span>Microsoft Excel</span>
+<span>Power BI</span>
+<span>HTML</span>
+<span>CSS</span>
+<span>JavaScript</span>
+</div>
 </section>
 
-<section id="contact">
-    <h2>Project Overview</h2>
-    <p>End-to-end Financial Data Analytics Project</p>
-    <p>Fraud Detection | Risk Analysis | Data Visualization</p>
+<section id="project">
+<h2>Project Files</h2>
+
+<p>
+Explore the source code and analysis files in the
+GitHub repository.
+</p>
+
+<br>
+
+<div class="project-links">
+
+<a href="https://github.com/dharsni103-oss/Financial-AI-Fraud-Detection-and-Risk-Assessment">
+GitHub Repository
+</a>
+
+<a href="https://github.com/dharsni103-oss/Financial-AI-Fraud-Detection-and-Risk-Assessment/tree/main/SQL">
+SQL Analysis
+</a>
+
+<a href="https://github.com/dharsni103-oss/Financial-AI-Fraud-Detection-and-Risk-Assessment/tree/main/Excel_Analysis">
+Excel Analysis
+</a>
+
+<a href="https://github.com/dharsni103-oss/Financial-AI-Fraud-Detection-and-Risk-Assessment/tree/main/PowerBI_Dashboard">
+Power BI Dashboard
+</a>
+
+<a href="https://github.com/dharsni103-oss/Financial-AI-Fraud-Detection-and-Risk-Assessment/tree/main/Python_Analysis">
+Python Analysis
+</a>
+
+</div>
 </section>
 
 <footer>
-    <p>Financial AI Project | Data Analytics Portfolio</p>
+<p>
+Financial AI Project | Fraud Detection & Risk Assessment
+</p>
+<p>Created as a Data Analytics Project</p>
 </footer>
 
-<script src="script.js"></script>
 </body>
 </html>
+
